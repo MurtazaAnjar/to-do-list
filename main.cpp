@@ -1,7 +1,28 @@
+#include "src/TodoList.h"
 #include <iostream>
 
-#include "src/hello.hpp"
-
 int main() {
-  std::cout << hello() << std::endl;
+  TodoList list;
+
+  list.add("Buy milk");
+  list.add("Buy eggs");
+  list.add("Prepare a lesson for CSC 122");
+  list.add("Sow beet seeds");
+
+  list.complete("Buy eggs");
+
+  std::cout << std::endl;
+  list.all();
+  std::cout << std::endl;
+
+  list.completed();
+  std::cout << std::endl;
+
+  list.incomplete();
+  std::cout << std::endl;
+
+  list.clear();
+  list.all();
+
+  return 0;
 }
